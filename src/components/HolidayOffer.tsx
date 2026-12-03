@@ -4,8 +4,8 @@ import type { Lang } from "@/config/site";
 import { countdown, promotionActive } from "@/lib/shop-rules";
 import { Button } from "@/components/ui/button";
 import gift from "@/assets/gift.png";
-import christmasTable from "@/assets/christmas-table.png.asset.json";
-import badge40 from "@/assets/christmas-badge-40.png.asset.json";
+import village from "@/assets/christmas-village.jpg";
+import badge40 from "@/assets/christmas-offer-40.png.asset.json";
 
 const L = {
   fr: { special: "Offre de Noël", title: "Joyeux Noël", packs: "sur les packs 40 & 60", limited: "Cycle de 72 h · reste :", deadline: "Jusqu’au 26 décembre inclus · heure de Paris", units: ["Heures", "Minutes", "Secondes"], close: "Fermer l'offre", cta: "Découvrir maintenant", modalCta: "Voir les packs en promo", enjoy: "Profitez de", enjoy2: "sur les packs 40 & 60 recettes !" },
@@ -105,7 +105,7 @@ export function OfferModal({ lang, now }: { lang: Lang; now: number | null }) {
         <Button variant="secondary" size="icon" onClick={close} aria-label={t.close} className="absolute -right-1 top-6 z-10 grid h-10 w-10 place-items-center rounded-full bg-cream text-cocoa shadow-cover transition hover:scale-110"><X className="h-5 w-5" /></Button>
         <div className="animate-badge-drop">
           <a href="#packs" onClick={close} className="block animate-badge-swing">
-            <img src={badge40.url} alt={`${t.special} -40% ${t.packs}`} width={572} height={1005} className="mx-auto max-h-[58vh] w-auto drop-shadow-2xl" />
+            <img src={badge40.url} alt={`${t.special} -40% ${t.packs}`} width={599} height={1024} className="mx-auto max-h-[58vh] w-auto drop-shadow-2xl" />
           </a>
         </div>
         <div className="mt-2 flex flex-col items-center gap-2.5 animate-fade-up [animation-delay:1.4s]">
@@ -137,7 +137,7 @@ export function FinalOffer({ lang, now }: { lang: Lang; now: number | null }) {
   const t = L[lang];
   return (
     <section className="relative mx-auto mt-14 max-w-6xl overflow-hidden rounded-[2rem] bg-cocoa md:mx-5 lg:mx-auto">
-      <img src={christmasTable.url} alt="" width={1672} height={941} loading="lazy" className="absolute inset-0 h-full w-full object-cover object-bottom" />
+      <img src={village} alt="" width={1672} height={941} loading="lazy" className="absolute inset-0 h-full w-full object-cover object-bottom" />
       <div className="absolute inset-0 bg-offer-fade" />
       <div className="relative flex flex-col items-start gap-5 px-6 pb-72 pt-10 md:px-12 md:pb-56">
         <p className="font-script text-3xl text-cream text-glow md:text-4xl"><span className="emoji">🎄</span> {t.special}</p>

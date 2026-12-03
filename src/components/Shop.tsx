@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Zap, ShieldCheck, Search, Heart, ChevronDown, ArrowRight, ArrowUp, Star, Gift, CircleHelp, PlayCircle, ChefHat, ClipboardCheck, Mail, Smartphone, Headphones, Plus, BookOpen } from "lucide-react";
-import christmasTable from "@/assets/christmas-table.png.asset.json";
-const hero = christmasTable.url;
+import hero from "@/assets/christmas-hero.jpg";
+import village from "@/assets/christmas-village.jpg";
 import bookFr from "@/assets/preview-book-fr.jpg";
 import bookEn from "@/assets/preview-book-en.jpg";
 import { LOGO_URL, PACKS, TESTIMONIALS, VIDEOS, type Lang } from "@/config/site";
@@ -297,6 +297,7 @@ export function Shop({ lang }: { lang: Lang }) {
           {x.nav.map((n, i) => <span key={n} className="flex items-center gap-3">{i > 0 && <span className="text-cream/40">|</span>}<a href={navIds[i]} className="hover:text-sun">{n}</a></span>)}
         </nav>
         <p className="mt-6 text-xs text-cream/70">© {new Date().getFullYear()} Délices Maison. {x.rights}</p>
+        <img src={village} alt="" width={1680} height={944} loading="lazy" className="mx-auto mt-8 w-full max-w-4xl animate-soft-pulse rounded-3xl object-cover shadow-cover" />
         <a href="#top" aria-label={x.top} className="absolute bottom-6 right-5 grid h-11 w-11 place-items-center rounded-full bg-cream/15 ring-1 ring-cream/30 hover:bg-cream/25"><ArrowUp className="h-5 w-5" /></a>
       </footer>
     </div>
